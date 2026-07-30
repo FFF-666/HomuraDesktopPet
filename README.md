@@ -28,9 +28,30 @@ Homura Desktop Pet 是一个原生 macOS 桌宠应用。你可以把晓美焰拖
 
 | 桌宠与形象 | 设置中心 |
 |:---:|:---:|
-| <img src="assets/pet.jpg" alt="晓美焰桌宠" width="420"> | <img src="assets/settings.jpg" alt="桌宠设置中心" width="420"> |
+| <img src="assets/pet-magical-clear.jpg" alt="魔法少女形象晓美焰桌宠实机截图" width="420"> | <img src="assets/settings.jpg" alt="桌宠设置中心" width="420"> |
 | 八种互动动作 | 无边框对话气泡 |
 | <img src="assets/interactions.jpg" alt="互动动作选项" width="420"> | <img src="assets/chat.jpg" alt="无边框对话气泡" width="420"> |
+
+## 角色画廊
+
+> [!NOTE]
+> 展示图中的角色头像和 Q 版动作均来自应用现有素材，人物没有经过 AI 重绘；紫色时钟背景为本项目新制作，也没有使用参考图中的作者签名或水印。应用中的实际显示效果请看下方“实机桌宠截图”。
+
+<p align="center">
+  <img src="assets/gallery-homura-dual.jpg" width="880" alt="晓美焰头像、挥手动作与枪械战斗动作组成的紫色时钟主题双形象展示图">
+</p>
+
+| 魔法少女形象 · 展示排版 | 枪械战斗形象 · 展示排版 |
+|:---:|:---:|
+| <img src="assets/gallery-homura-magical.jpg" width="420" alt="晓美焰魔法少女头像、站立与挥手动作的紫色时钟背景展示图"> | <img src="assets/gallery-homura-firearms.jpg" width="420" alt="晓美焰枪械战斗头像、持枪站立与战斗准备动作的深紫色时钟背景展示图"> |
+
+### 实机桌宠截图
+
+两张截图都在桌宠尺寸调至 **440 px 最大值** 后重新捕获，未持枪与持枪形象使用相同构图，方便直接比较。
+
+| 魔法少女形象 · 未持枪 | 枪械战斗形象 · 持枪 |
+|:---:|:---:|
+| <img src="assets/pet-magical-clear.jpg" width="420" alt="440 px 最大尺寸下的魔法少女形象晓美焰桌宠实机截图"> | <img src="assets/pet-firearms-clear.jpg" width="420" alt="440 px 最大尺寸下的枪械战斗形象晓美焰桌宠实机截图"> |
 
 ## 下载与安装
 
