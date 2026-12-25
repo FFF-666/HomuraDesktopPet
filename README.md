@@ -22,6 +22,30 @@
 > [!IMPORTANT]
 > 当前版本为 **v0.1.0**，需要 **macOS 13 或更高版本**，并且仅支持搭载 Apple Silicon 的 Mac（M1、M2、M3、M4 等 arm64 机型）。应用目前没有 Developer ID 签名，也未经过 Apple 公证，因此首次打开时会出现 macOS 安全提示。
 
+## 下载、安装与系统版本选择
+
+| 你的设备 / 系统 | 应该下载 | 说明 |
+|---|---|---|
+| **Mac（Apple Silicon，macOS 13+）** | `HomuraDesktopPet-v0.1.0-macOS-arm64.zip` | 原生 Swift / SpriteKit 版（含桌宠互动与对话） |
+| **Windows 10 / 11（x64，安装版）** | `HomuraDesktopPet-v0.1.0-windows-x64-setup.exe` | 原生 Win32 透明置顶桌宠（双服装、拖拽、动作菜单、快捷方式与卸载） |
+| **Windows 10 / 11（x64，便携版）** | `HomuraDesktopPet-v0.1.0-windows-x64.zip` | 解压即用，双击 `HomuraDesktopPet.exe` |
+
+前往 [HomuraDesktopPet Releases v0.1.0](https://github.com/FFF-666/HomuraDesktopPet/releases/tag/v0.1.0) 下载。
+
+**macOS 安装命令：**
+```sh
+curl -LO https://github.com/FFF-666/HomuraDesktopPet/releases/download/v0.1.0/HomuraDesktopPet-v0.1.0-macOS-arm64.zip
+unzip HomuraDesktopPet-v0.1.0-macOS-arm64.zip
+# 拖入「应用程序」；未公证首次打开右键「打开」或在「隐私与安全性」放行
+```
+
+**Windows 安装命令（PowerShell）：**
+```powershell
+Invoke-WebRequest -Uri "https://github.com/FFF-666/HomuraDesktopPet/releases/download/v0.1.0/HomuraDesktopPet-v0.1.0-windows-x64-setup.exe" -OutFile "HomuraDesktopPet-v0.1.0-windows-x64-setup.exe"
+Get-FileHash -Algorithm SHA256 .\HomuraDesktopPet-v0.1.0-windows-x64-setup.exe
+# 与 HomuraDesktopPet-v0.1.0-windows-x64.SHA256SUMS.txt 核对后双击运行
+```
+
 ## 一眼看懂
 
 Homura Desktop Pet 是一个原生 macOS 桌宠应用。你可以把晓美焰拖到桌面的任意位置，与她互动、调整动作节奏，或通过无边框气泡进行对话。
